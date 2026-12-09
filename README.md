@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/de4c295c-cdc4-4c18-9d1c-390bbf5f9b52
 
 ### Featured Projects
 
-* **TennisGOAT** ([Tableau Dashboard](https://public.tableau.com/app/profile/vishal.srikanth/viz/WhoistheGOATofTennis/02KPICommandCenter2))
+* **TennisGOAT** ([Tableau Dashboard](https://public.tableau.com/app/profile/vishal.srikanth/viz/WhoistheGOATofTennis/02KPICommandCenter2)), ([GitHub Repo](https://github.com/Vishal-Srikanth/TennisGOAT))
   * *Tech:* Python, Jupyter Notebook, Custom Statistical Formulas
   * Engineered statistical data models to determine the greatest tennis player of all time using custom metrics measuring Surface Adaptability, Clutch Index, and Dominance Ratio across Federer, Nadal, and Djokovic.
   
