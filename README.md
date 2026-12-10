@@ -45,11 +45,15 @@ https://github.com/user-attachments/assets/de4c295c-cdc4-4c18-9d1c-390bbf5f9b52
 
 * **MapKW** ([GitHub Repo](https://github.com/Vishal-Srikanth/MapKW)), ([Tableau Dashboard](https://public.tableau.com/app/profile/vishal.srikanth/viz/MapKW/01InteractiveMap))
   * *Tech:* Python, Jupyter Notebook, NetworkX, OSMnx, Tableau, Graph Theory, Search Algorithms
-  * Developed a graph-based urban routing system leveraging Dijkstra, A*, Bidirectional Dijkstra, BFS and Yen’s algorithms to optimize travel paths across Kitchener–Waterloo, visualizing 8,616 precomputed routes through an interactive Tableau dashboard..
+  * Developed a graph-based urban routing system leveraging Dijkstra, A*, Bidirectional Dijkstra, BFS and Yen’s algorithms to optimize travel paths across Kitchener–Waterloo, visualizing 8,616 precomputed routes through an interactive Tableau dashboard.
 
 * **Let's Land This!: Deep Q-Learning Lunar Lander** ([GitHub Repo](https://github.com/Vishal-Srikanth/Lets-Land-This_Deep-Q-Learning-Lunar-Lander))
   * *Tech*: Python, PyTorch, Reinforcement Learning, Gymnasium
-  * Engineered an autonomous Deep Q-Network (DQN) agent to master simulated lunar descents, integrating experience replay, target networks, and disk-optimized checkpointing alongside multi-dimensional visual analytics..
+  * Engineered an autonomous Deep Q-Network (DQN) agent to master simulated lunar descents, integrating experience replay, target networks, and disk-optimized checkpointing alongside multi-dimensional visual analytics.
+ 
+* **GitHub Profile Audio Introduction** ([GitHub Repo](https://github.com/Vishal-Srikanth/Vishal-GitHub-Profile-Audio-Introduction))
+  * *Tech*: Amazon Polly, Amazon S3, Amazon CloudFront, AWS Budgets, Draw.io (for Architecture Diagram)
+  * An end-to-end cloud engineering project that transforms a professional introduction into synthesized speech using Amazon Polly, securely stores the generated audio in Amazon S3, and delivers it through Amazon CloudFront.
     
 * **Voices of Walmart** ([GitHub Repo](https://github.com/smokytrails/Voices-of-Walmart))
   * *Tech:* Python, NLTK, Scikit-learn, Cross-Validation
